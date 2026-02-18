@@ -1,0 +1,8 @@
+# flutter_native_splash-development.yaml
+flutter_native_splash:
+  color: "#29384D"
+  image: assets/images/splahs_image.png
+
+  android_12:
+    image: assets/images/splahs_image.png
+    icon_background_color: "#29384D"
